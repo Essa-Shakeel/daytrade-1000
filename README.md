@@ -102,7 +102,7 @@ SPEC.md        every rule, its 10 settings and its source, fixed before testing
 results/       results.csv, RESULTS.md and the charts
 ```
 
-Sister projects: [Strategy Finale](https://github.com/Essa-Shakeel/strategy-finale) (one rule picked from all of them and tested on 2024-2026), [Swing 10000](https://github.com/Essa-Shakeel/swing-10000), [Quant 100](https://github.com/Essa-Shakeel/quant-100), 100 longer-horizon strategies on the same ETFs.
+Sister projects: [Swing 10000](https://github.com/Essa-Shakeel/swing-10000), [Quant 100](https://github.com/Essa-Shakeel/quant-100), 100 longer-horizon strategies on the same ETFs.
 
 ## Disclaimer
 
